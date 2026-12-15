@@ -74,7 +74,7 @@ form {
 
 .hero {
   text-align: center;
-  background-image: linear-gradient(#0000004d, #0000 30%), url('../images/sanyi-new-bg-min.jpg');
+  background-image: linear-gradient(#0000004d, #0000 30%), url('../images/hero-csapat-2026.jpg');
   background-position: 0 0, 50% 90%;
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -725,8 +725,14 @@ form {
   background-image: linear-gradient(0deg, #00000080, #0000 50%), url('../images/Laci.jpg');
 }
 
+.team-member.majlath {
+  background-image: linear-gradient(0deg, #00000080, #0000 50%), url('../images/majlath-mate-card.jpg');
+  background-position: 0 0, 50% 20%;
+}
+
 .team-member.zsolt {
-  background-image: linear-gradient(0deg, #00000080, #0000 50%), url('../images/Zsolt.jpg');
+  background-image: linear-gradient(0deg, #00000080, #0000 50%), url('../images/terjek-zsolt.jpg');
+  background-position: 0 0, 50% 12%;
 }
 
 .title {
@@ -2044,8 +2050,12 @@ form {
   position: relative;
 }
 
+.membersection.e {
+  background-color: #14396c;
+}
+
 .membersection.d {
-  background-color: #133161;
+  background-color: #122f59;
 }
 
 .columns-5 {
@@ -2121,9 +2131,16 @@ form {
   background-size: cover;
 }
 
+.member-image-mask.majlath {
+  background-image: url('../images/majlath-mate.jpg');
+  background-position: 50% 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 .member-image-mask.zsolt {
-  background-image: url('../images/Zsolt.jpg');
-  background-position: 100% 70%;
+  background-image: url('../images/terjek-zsolt.jpg');
+  background-position: 50% 0;
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -2304,7 +2321,9 @@ form {
   margin-bottom: 12px;
 }
 
-@media screen and (min-width: 1920px) {
+/* Static team row only once all 5 cards fit at full size:
+   5 x 460px + 4 x 24px gap + 80px padding = 2476px. Below that the carousel runs. */
+@media screen and (min-width: 2476px) {
   .carousel-container {
     display: none;
   }
@@ -2314,9 +2333,15 @@ form {
   }
 
   .alt-team-container {
+    width: 100vw;
+    max-width: none;
+    margin-left: 50%;
     display: flex;
+    transform: translateX(-50%);
   }
+}
 
+@media screen and (min-width: 1920px) {
   .fs-consent_prefs_submit {
     color: #00296b;
     background-color: #f7f9fc;
@@ -2714,7 +2739,11 @@ form {
   }
 
   .member-image-mask.zsolt {
-    background-position: 50% 30%;
+    background-position: 50% 15%;
+  }
+
+  .member-image-mask.majlath {
+    background-position: 50% 15%;
   }
 
   .column-14 {
