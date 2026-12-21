@@ -192,3 +192,10 @@
     init();
   }
 })();
+
+/* Footer copyright year: always shows the current year. */
+(function () {
+  var year = new Date().getFullYear();
+  var nodes = document.querySelectorAll('.js-current-year');
+  for (var i = 0; i < nodes.length; i++) nodes[i].textContent = year;
+})();
